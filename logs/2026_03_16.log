@@ -153,3 +153,6 @@
 2026-03-16 21:47:04,698 | INFO | src.api.routes.predict | Received single URL prediction request: https://paypaI.com-login-example.org
 2026-03-16 21:47:04,699 | INFO | src.api.services.prediction_service | Extracting features for URL: https://paypaI.com-login-example.org
 2026-03-16 21:47:04,699 | INFO | src.api.services.prediction_service | Predicting using model pipeline...
+2026-03-17 01:15:11,362 | INFO | src.api.routes.predict | Received single URL prediction request: https://google.secure-login-example.com
+2026-03-17 01:15:11,362 | INFO | src.api.services.prediction_service | Extracting features for URL: https://google.secure-login-example.com
+2026-03-17 01:15:11,367 | INFO | src.api.services.prediction_service | Predicting using model pipeline...

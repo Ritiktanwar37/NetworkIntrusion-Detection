@@ -9,14 +9,48 @@ from pathlib import Path
 root_path = Path(__file__).resolve().parents[1]
 sys.path.append(str(root_path))
 
-# Import custom logger and exception
+import subprocess
+import time
 from src.core.logger import get_logger
 from src.core.exceptions import BaseAppException
 
 logger = get_logger(__name__)
 
+def is_backend_running(url="http://127.0.0.1:8000/health"):
+    try:
+        response = requests.get(url, timeout=1)
+        return response.status_code == 200
+    except requests.exceptions.RequestException:
+        return False
+
+def start_backend():
+    if not is_backend_running():
+        logger.info("Backend not detected. Starting FastAPI server...")
+        # Use absolute path to python and main.py
+        api_main = root_path / "src" / "api" / "main.py"
+        python_exe = sys.executable
+        
+        # Start backend as a background process
+        process = subprocess.Popen(
+            [python_exe, str(api_main)],
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            cwd=str(root_path.parent)
+        )
+        # Give it a few seconds to warm up
+        time.sleep(3)
+        if is_backend_running():
+            logger.info("Backend started successfully.")
+            return True
+        else:
+            logger.error("Failed to start backend automatically.")
+            return False
+    return True
+
 try:
     logger.info("Streamlit app starting")
+    # Try to ensure backend is running
+    backend_status = start_backend()
     st.set_page_config(page_title="Network Security Analysis", page_icon="🛡️", layout="wide")
 
     # Premium CSS injection
