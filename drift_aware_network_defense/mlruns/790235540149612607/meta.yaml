@@ -1,0 +1,7 @@
+artifact_location: file:///Users/saurabh/Documents/Projects_ML/Intrusion_detection/drift_aware_network_defense/mlruns/790235540149612607
+creation_time: 1773675468178
+experiment_id: '790235540149612607'
+last_update_time: 1773675468178
+lifecycle_stage: active
+name: network_defense_experiment
+workspace: default

@@ -1,0 +1,31 @@
+app:
+  name: drift-aware-network-defense
+  environment: development
+
+database:
+  uri: ${MONGO_URI}
+  db_name: network_db
+  collection_name: network_logs
+  batch_size: 10000
+
+mlflow:
+  tracking_uri: file:///Users/saurabh/Documents/Projects_ML/Intrusion_detection/drift_aware_network_defense/mlruns
+  experiment_name: network_defense_experiment
+  registered_model_name: network_defense_model
+
+model:
+  random_state: 42
+  test_size: 0.2
+
+hyperparameters:
+  n_estimators: [100, 200, 300]
+  max_depth: [4, 6, 8]
+  learning_rate: [0.01, 0.05, 0.1]
+  subsample: [0.8, 1.0]
+
+drift:
+  method: psi
+  threshold: 0.2
+
+training:
+  retrain_if_drift: true

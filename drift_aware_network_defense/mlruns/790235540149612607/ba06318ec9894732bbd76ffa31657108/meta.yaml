@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/saurabh/Documents/Projects_ML/Intrusion_detection/drift_aware_network_defense/mlruns/790235540149612607/ba06318ec9894732bbd76ffa31657108/artifacts
+end_time: 1773677283681
+entry_point_name: ''
+experiment_id: '790235540149612607'
+lifecycle_stage: active
+run_id: ba06318ec9894732bbd76ffa31657108
+run_name: smiling-lark-873
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773677282256
+status: 3
+tags: []
+user_id: saurabh

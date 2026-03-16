@@ -1,0 +1,10 @@
+artifact_location: file:///Users/saurabh/Documents/Projects_ML/Intrusion_detection/drift_aware_network_defense/mlruns/790235540149612607/models/m-a93440658d884805ab2c8744e7363d7d/artifacts
+creation_timestamp: 1773675553928
+experiment_id: '790235540149612607'
+last_updated_timestamp: 1773675555483
+model_id: m-a93440658d884805ab2c8744e7363d7d
+model_type: null
+name: model
+source_run_id: eac51b960d9d4c3ba59edd37a7038b24
+status: 2
+status_message: null

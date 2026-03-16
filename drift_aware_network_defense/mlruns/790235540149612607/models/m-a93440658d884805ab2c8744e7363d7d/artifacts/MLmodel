@@ -1,0 +1,22 @@
+artifact_path: file:///Users/saurabh/Documents/Projects_ML/Intrusion_detection/drift_aware_network_defense/mlruns/790235540149612607/models/m-a93440658d884805ab2c8744e7363d7d/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.14.3
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.2.0
+mlflow_version: 3.10.1
+model_id: m-a93440658d884805ab2c8744e7363d7d
+model_size_bytes: 785452
+model_uuid: m-a93440658d884805ab2c8744e7363d7d
+prompts: null
+run_id: eac51b960d9d4c3ba59edd37a7038b24
+utc_time_created: '2026-03-16 15:39:13.932079'

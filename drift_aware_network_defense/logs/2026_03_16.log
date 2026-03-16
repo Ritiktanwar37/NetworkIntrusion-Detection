@@ -1,0 +1,171 @@
+2026-03-16 21:07:06,852 | INFO | src.data.ingestion | Initializing MongoDB connection (with CSV fallback)...
+2026-03-16 21:07:08,870 | WARNING | src.data.ingestion | Failed to connect to MongoDB: localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 2.0s, Topology Description: <TopologyDescription id: 69b823a2c4c68c458ccdfccd, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>. Falling back to local CSV.
+2026-03-16 21:07:08,899 | ERROR | __main__ | Training failed: API request to endpoint /api/2.0/mlflow/experiments/get-by-name failed with error code 403 != 200. Response body: ''
+2026-03-16 21:07:46,123 | INFO | src.data.ingestion | Initializing MongoDB connection (with CSV fallback)...
+2026-03-16 21:07:48,146 | WARNING | src.data.ingestion | Failed to connect to MongoDB: localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 2.0s, Topology Description: <TopologyDescription id: 69b823ca713e36abeba4b0f5, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>. Falling back to local CSV.
+2026-03-16 21:07:48,179 | INFO | src.pipelines.training_pipeline | Starting training pipeline...
+2026-03-16 21:07:48,180 | INFO | src.data.ingestion | Fetching data from local CSV: /Users/saurabh/Documents/Projects_ML/Intrusion_detection/drift_aware_network_defense/src/data/phisingData.csv
+2026-03-16 21:07:48,193 | INFO | src.data.ingestion | Fetched 11055 records from CSV.
+2026-03-16 21:07:48,193 | INFO | src.data.validation | Starting schema validation...
+2026-03-16 21:07:48,194 | ERROR | src.pipelines.training_pipeline | Unexpected pipeline error
+2026-03-16 21:07:48,194 | ERROR | __main__ | Training failed: 'list' object has no attribute 'keys'
+2026-03-16 21:08:08,862 | INFO | src.data.ingestion | Initializing MongoDB connection (with CSV fallback)...
+2026-03-16 21:08:10,885 | WARNING | src.data.ingestion | Failed to connect to MongoDB: localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 2.0s, Topology Description: <TopologyDescription id: 69b823e09c4b2fbeb5265ff7, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>. Falling back to local CSV.
+2026-03-16 21:08:10,905 | INFO | src.pipelines.training_pipeline | Starting training pipeline...
+2026-03-16 21:08:10,905 | INFO | src.data.ingestion | Fetching data from local CSV: /Users/saurabh/Documents/Projects_ML/Intrusion_detection/drift_aware_network_defense/src/data/phisingData.csv
+2026-03-16 21:08:10,926 | INFO | src.data.ingestion | Fetched 11055 records from CSV.
+2026-03-16 21:08:10,927 | INFO | src.data.validation | Starting schema validation...
+2026-03-16 21:08:10,928 | ERROR | src.pipelines.training_pipeline | Pipeline failed: Unsupported type in schema: int64
+2026-03-16 21:08:10,928 | ERROR | __main__ | Training failed: Unsupported type in schema: int64
+2026-03-16 21:08:24,610 | INFO | src.data.ingestion | Initializing MongoDB connection (with CSV fallback)...
+2026-03-16 21:08:26,632 | WARNING | src.data.ingestion | Failed to connect to MongoDB: localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 2.0s, Topology Description: <TopologyDescription id: 69b823f0d8faf3e1417814db, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>. Falling back to local CSV.
+2026-03-16 21:08:26,645 | INFO | src.pipelines.training_pipeline | Starting training pipeline...
+2026-03-16 21:08:26,646 | INFO | src.data.ingestion | Fetching data from local CSV: /Users/saurabh/Documents/Projects_ML/Intrusion_detection/drift_aware_network_defense/src/data/phisingData.csv
+2026-03-16 21:08:26,657 | INFO | src.data.ingestion | Fetched 11055 records from CSV.
+2026-03-16 21:08:26,658 | INFO | src.data.validation | Starting schema validation...
+2026-03-16 21:08:26,658 | INFO | src.data.validation | Schema validation passed successfully.
+2026-03-16 21:08:26,659 | ERROR | src.pipelines.training_pipeline | Unexpected pipeline error
+2026-03-16 21:08:26,659 | ERROR | __main__ | Training failed: "['result'] not found in axis"
+2026-03-16 21:08:47,278 | INFO | src.data.ingestion | Initializing MongoDB connection (with CSV fallback)...
+2026-03-16 21:08:49,295 | WARNING | src.data.ingestion | Failed to connect to MongoDB: localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 2.0s, Topology Description: <TopologyDescription id: 69b82407d3a9710c5fb139be, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>. Falling back to local CSV.
+2026-03-16 21:08:49,318 | INFO | src.pipelines.training_pipeline | Starting training pipeline...
+2026-03-16 21:08:49,319 | INFO | src.data.ingestion | Fetching data from local CSV: /Users/saurabh/Documents/Projects_ML/Intrusion_detection/drift_aware_network_defense/src/data/phisingData.csv
+2026-03-16 21:08:49,335 | INFO | src.data.ingestion | Fetched 11055 records from CSV.
+2026-03-16 21:08:49,335 | INFO | src.data.validation | Starting schema validation...
+2026-03-16 21:08:49,336 | INFO | src.data.validation | Schema validation passed successfully.
+2026-03-16 21:08:49,343 | INFO | src.models.trainer | Splitting dataset into train and test sets...
+2026-03-16 21:08:49,348 | INFO | src.models.tuner | Starting hyperparameter tuning...
+2026-03-16 21:08:50,828 | ERROR | src.models.tuner | Hyperparameter tuning failed
+2026-03-16 21:08:50,828 | ERROR | src.models.trainer | Model training failed
+2026-03-16 21:08:50,828 | ERROR | src.pipelines.training_pipeline | Pipeline failed: 
+All the 15 fits failed.
+It is very likely that your model is misconfigured.
+You can try to debug the error by setting error_score='raise'.
+
+Below are more details about the failures:
+--------------------------------------------------------------------------------
+15 fits failed with the following error:
+Traceback (most recent call last):
+  File "/Users/saurabh/Documents/Projects_ML/Intrusion_detection/.venv/lib/python3.14/site-packages/sklearn/model_selection/_validation.py", line 833, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saurabh/Documents/Projects_ML/Intrusion_detection/.venv/lib/python3.14/site-packages/xgboost/core.py", line 751, in inner_f
+    return func(**kwargs)
+  File "/Users/saurabh/Documents/Projects_ML/Intrusion_detection/.venv/lib/python3.14/site-packages/xgboost/sklearn.py", line 1761, in fit
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Invalid classes inferred from unique values of `y`.  Expected: [0 1], got [-1  1]
+
+2026-03-16 21:08:50,829 | ERROR | __main__ | Training failed: 
+All the 15 fits failed.
+It is very likely that your model is misconfigured.
+You can try to debug the error by setting error_score='raise'.
+
+Below are more details about the failures:
+--------------------------------------------------------------------------------
+15 fits failed with the following error:
+Traceback (most recent call last):
+  File "/Users/saurabh/Documents/Projects_ML/Intrusion_detection/.venv/lib/python3.14/site-packages/sklearn/model_selection/_validation.py", line 833, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/saurabh/Documents/Projects_ML/Intrusion_detection/.venv/lib/python3.14/site-packages/xgboost/core.py", line 751, in inner_f
+    return func(**kwargs)
+  File "/Users/saurabh/Documents/Projects_ML/Intrusion_detection/.venv/lib/python3.14/site-packages/xgboost/sklearn.py", line 1761, in fit
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: Invalid classes inferred from unique values of `y`.  Expected: [0 1], got [-1  1]
+
+2026-03-16 21:09:09,466 | INFO | src.data.ingestion | Initializing MongoDB connection (with CSV fallback)...
+2026-03-16 21:09:11,484 | WARNING | src.data.ingestion | Failed to connect to MongoDB: localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 2.0s, Topology Description: <TopologyDescription id: 69b8241d1d8ed76a12a96dcc, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>. Falling back to local CSV.
+2026-03-16 21:09:11,501 | INFO | src.pipelines.training_pipeline | Starting training pipeline...
+2026-03-16 21:09:11,501 | INFO | src.data.ingestion | Fetching data from local CSV: /Users/saurabh/Documents/Projects_ML/Intrusion_detection/drift_aware_network_defense/src/data/phisingData.csv
+2026-03-16 21:09:11,517 | INFO | src.data.ingestion | Fetched 11055 records from CSV.
+2026-03-16 21:09:11,517 | INFO | src.data.validation | Starting schema validation...
+2026-03-16 21:09:11,518 | INFO | src.data.validation | Schema validation passed successfully.
+2026-03-16 21:09:11,525 | INFO | src.models.trainer | Splitting dataset into train and test sets...
+2026-03-16 21:09:11,528 | INFO | src.models.tuner | Starting hyperparameter tuning...
+2026-03-16 21:09:13,459 | INFO | src.models.tuner | Best parameters found: {'subsample': 0.8, 'n_estimators': 200, 'max_depth': 8, 'learning_rate': 0.05}
+2026-03-16 21:09:13,459 | INFO | src.models.trainer | Training best model...
+2026-03-16 21:09:13,777 | INFO | src.models.trainer | Evaluating model...
+2026-03-16 21:09:13,780 | INFO | src.models.trainer | Accuracy: 0.9706015377657169
+2026-03-16 21:09:13,780 | INFO | src.models.trainer | F1 Score: 0.973800886739218
+2026-03-16 21:09:13,780 | INFO | src.models.trainer | Classification Report:
+2026-03-16 21:09:13,782 | INFO | src.models.trainer | 
+              precision    recall  f1-score   support
+
+           0       0.98      0.96      0.97       980
+           1       0.97      0.98      0.97      1231
+
+    accuracy                           0.97      2211
+   macro avg       0.97      0.97      0.97      2211
+weighted avg       0.97      0.97      0.97      2211
+
+2026-03-16 21:09:15,485 | INFO | src.mlflow_utils.registry | Registering model in MLflow registry...
+2026-03-16 21:09:15,493 | INFO | src.mlflow_utils.registry | Transitioning model version 1 to Staging
+2026-03-16 21:09:15,495 | INFO | src.pipelines.training_pipeline | Training pipeline completed successfully.
+2026-03-16 21:13:44,979 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:34:23,489 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
+2026-03-16 21:34:24,244 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
+2026-03-16 21:35:39,489 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
+2026-03-16 21:35:40,248 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
+2026-03-16 21:37:34,542 | INFO | src.data.ingestion | Initializing MongoDB connection (with CSV fallback)...
+2026-03-16 21:37:36,562 | WARNING | src.data.ingestion | Failed to connect to MongoDB: localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 2.0s, Topology Description: <TopologyDescription id: 69b82ac6477b31283b0e5558, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>. Falling back to local CSV.
+2026-03-16 21:37:36,575 | INFO | src.pipelines.training_pipeline | Starting training pipeline...
+2026-03-16 21:37:36,575 | INFO | src.data.ingestion | Fetching data from local CSV: /Users/saurabh/Documents/Projects_ML/Intrusion_detection/drift_aware_network_defense/src/data/phisingData.csv
+2026-03-16 21:37:36,590 | INFO | src.data.ingestion | Fetched 11055 records from CSV.
+2026-03-16 21:37:36,590 | INFO | src.data.validation | Starting schema validation...
+2026-03-16 21:37:36,590 | INFO | src.data.validation | Schema validation passed successfully.
+2026-03-16 21:37:36,592 | INFO | src.models.trainer | Splitting dataset into train and test sets...
+2026-03-16 21:37:36,597 | INFO | src.models.tuner | Starting hyperparameter tuning...
+2026-03-16 21:37:38,678 | INFO | src.models.tuner | Best parameters found: {'subsample': 0.8, 'n_estimators': 300, 'max_depth': 6, 'learning_rate': 0.1}
+2026-03-16 21:37:38,678 | INFO | src.models.trainer | Creating and training best model within a Pipeline...
+2026-03-16 21:37:39,052 | INFO | src.models.trainer | Evaluating pipeline model...
+2026-03-16 21:37:39,056 | INFO | src.models.trainer | Accuracy: 0.9764812302125735
+2026-03-16 21:37:39,056 | INFO | src.models.trainer | F1 Score: 0.9790322580645161
+2026-03-16 21:37:39,056 | INFO | src.models.trainer | Classification Report:
+2026-03-16 21:37:39,058 | INFO | src.models.trainer | 
+              precision    recall  f1-score   support
+
+           0       0.98      0.96      0.97       980
+           1       0.97      0.99      0.98      1231
+
+    accuracy                           0.98      2211
+   macro avg       0.98      0.98      0.98      2211
+weighted avg       0.98      0.98      0.98      2211
+
+2026-03-16 21:37:39,130 | ERROR | src.pipelines.training_pipeline | Unexpected pipeline error
+2026-03-16 21:37:39,131 | ERROR | __main__ | Training failed: 'Pipeline' object has no attribute 'save_model'
+2026-03-16 21:37:57,772 | INFO | src.data.ingestion | Initializing MongoDB connection (with CSV fallback)...
+2026-03-16 21:37:59,792 | WARNING | src.data.ingestion | Failed to connect to MongoDB: localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 2.0s, Topology Description: <TopologyDescription id: 69b82add85790b222a6b02e2, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>. Falling back to local CSV.
+2026-03-16 21:37:59,800 | INFO | src.pipelines.training_pipeline | Starting training pipeline...
+2026-03-16 21:37:59,800 | INFO | src.data.ingestion | Fetching data from local CSV: /Users/saurabh/Documents/Projects_ML/Intrusion_detection/drift_aware_network_defense/src/data/phisingData.csv
+2026-03-16 21:37:59,811 | INFO | src.data.ingestion | Fetched 11055 records from CSV.
+2026-03-16 21:37:59,811 | INFO | src.data.validation | Starting schema validation...
+2026-03-16 21:37:59,811 | INFO | src.data.validation | Schema validation passed successfully.
+2026-03-16 21:37:59,813 | INFO | src.models.trainer | Splitting dataset into train and test sets...
+2026-03-16 21:37:59,816 | INFO | src.models.tuner | Starting hyperparameter tuning...
+2026-03-16 21:38:01,874 | INFO | src.models.tuner | Best parameters found: {'subsample': 1.0, 'n_estimators': 200, 'max_depth': 8, 'learning_rate': 0.1}
+2026-03-16 21:38:01,874 | INFO | src.models.trainer | Creating and training best model within a Pipeline...
+2026-03-16 21:38:02,194 | INFO | src.models.trainer | Evaluating pipeline model...
+2026-03-16 21:38:02,197 | INFO | src.models.trainer | Accuracy: 0.9760289461781999
+2026-03-16 21:38:02,197 | INFO | src.models.trainer | F1 Score: 0.9786031489705289
+2026-03-16 21:38:02,197 | INFO | src.models.trainer | Classification Report:
+2026-03-16 21:38:02,200 | INFO | src.models.trainer | 
+              precision    recall  f1-score   support
+
+           0       0.98      0.97      0.97       980
+           1       0.97      0.98      0.98      1231
+
+    accuracy                           0.98      2211
+   macro avg       0.98      0.97      0.98      2211
+weighted avg       0.98      0.98      0.98      2211
+
+2026-03-16 21:38:03,681 | INFO | src.mlflow_utils.registry | Registering model in MLflow registry...
+2026-03-16 21:38:03,694 | INFO | src.mlflow_utils.registry | Transitioning model version 2 to Staging
+2026-03-16 21:38:03,698 | INFO | src.pipelines.training_pipeline | Training pipeline completed successfully.
+2026-03-16 21:38:11,869 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
+2026-03-16 21:38:12,395 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
+2026-03-16 21:38:55,177 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
+2026-03-16 21:38:55,699 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging

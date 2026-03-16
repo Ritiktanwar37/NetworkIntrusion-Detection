@@ -1,0 +1,16 @@
+creation_timestamp: 1773675555490
+current_stage: Staging
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1773675555494
+model_id: m-a93440658d884805ab2c8744e7363d7d
+name: network_defense_model
+run_id: eac51b960d9d4c3ba59edd37a7038b24
+run_link: null
+source: models:/m-a93440658d884805ab2c8744e7363d7d
+status: READY
+status_message: null
+storage_location: file:///Users/saurabh/Documents/Projects_ML/Intrusion_detection/drift_aware_network_defense/mlruns/790235540149612607/models/m-a93440658d884805ab2c8744e7363d7d/artifacts
+user_id: null
+version: 1
+workspace: default

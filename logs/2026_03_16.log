@@ -1,0 +1,155 @@
+2026-03-16 21:18:38,175 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:19:12,744 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:19:34,064 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:19:34,122 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:23:58,942 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:24:25,693 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:24:25,703 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:24:25,716 | INFO | src.api.routes.predict | Received single URL prediction request: https://www.krishnaik.in/project/swarmai-build-a-multi-agent-personal-assistant
+2026-03-16 21:24:25,716 | INFO | src.api.services.prediction_service | Scanning URL: https://www.krishnaik.in/project/swarmai-build-a-multi-agent-personal-assistant
+2026-03-16 21:24:25,719 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
+2026-03-16 21:24:26,166 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:25:03,459 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:25:03,469 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:25:03,475 | INFO | src.api.routes.predict | Received single URL prediction request: https://www.krishnaik.in/project/payment
+2026-03-16 21:25:03,475 | INFO | src.api.services.prediction_service | Scanning URL: https://www.krishnaik.in/project/payment
+2026-03-16 21:25:03,476 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:26:52,880 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:26:52,967 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:26:52,977 | INFO | src.api.routes.predict | Received single URL prediction request: https://www.python.org
+2026-03-16 21:26:52,977 | INFO | src.api.services.prediction_service | Scanning URL: https://www.python.org
+2026-03-16 21:26:52,980 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:26:55,518 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:26:55,528 | INFO | src.api.routes.predict | Received single URL prediction request: https://www.python.org
+2026-03-16 21:26:55,528 | INFO | src.api.services.prediction_service | Scanning URL: https://www.python.org
+2026-03-16 21:26:55,529 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:26:56,067 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:26:56,076 | INFO | src.api.routes.predict | Received single URL prediction request: https://www.python.org
+2026-03-16 21:26:56,076 | INFO | src.api.services.prediction_service | Scanning URL: https://www.python.org
+2026-03-16 21:26:56,077 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:26:56,197 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:26:56,201 | INFO | src.api.routes.predict | Received single URL prediction request: https://www.python.org
+2026-03-16 21:26:56,201 | INFO | src.api.services.prediction_service | Scanning URL: https://www.python.org
+2026-03-16 21:26:56,201 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:26:56,364 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:26:56,367 | INFO | src.api.routes.predict | Received single URL prediction request: https://www.python.org
+2026-03-16 21:26:56,367 | INFO | src.api.services.prediction_service | Scanning URL: https://www.python.org
+2026-03-16 21:26:56,368 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:26:56,515 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:26:56,518 | INFO | src.api.routes.predict | Received single URL prediction request: https://www.python.org
+2026-03-16 21:26:56,518 | INFO | src.api.services.prediction_service | Scanning URL: https://www.python.org
+2026-03-16 21:26:56,518 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:30:54,263 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:31:20,978 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:31:23,164 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:31:23,173 | INFO | src.api.routes.predict | Received single URL prediction request: https://www.python.org
+2026-03-16 21:31:23,174 | INFO | src.api.services.prediction_service | Extracting features for URL: https://www.python.org
+2026-03-16 21:31:23,176 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
+2026-03-16 21:31:23,565 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:32:11,372 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:32:11,373 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:32:11,443 | INFO | src.api.routes.predict | Received single URL prediction request: https://paypaI.com-login-example.org
+2026-03-16 21:32:11,443 | INFO | src.api.services.prediction_service | Extracting features for URL: https://paypaI.com-login-example.org
+2026-03-16 21:32:11,448 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:32:12,655 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:32:12,663 | INFO | src.api.routes.predict | Received single URL prediction request: https://paypaI.com-login-example.org
+2026-03-16 21:32:12,663 | INFO | src.api.services.prediction_service | Extracting features for URL: https://paypaI.com-login-example.org
+2026-03-16 21:32:12,664 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:32:13,831 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:32:13,837 | INFO | src.api.routes.predict | Received single URL prediction request: https://paypaI.com-login-example.org
+2026-03-16 21:32:13,838 | INFO | src.api.services.prediction_service | Extracting features for URL: https://paypaI.com-login-example.org
+2026-03-16 21:32:13,839 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:32:17,697 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:32:17,703 | INFO | src.api.routes.predict | Received single URL prediction request: https://paypaI.com-login-example.org
+2026-03-16 21:32:17,703 | INFO | src.api.services.prediction_service | Extracting features for URL: https://paypaI.com-login-example.org
+2026-03-16 21:32:17,704 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:32:18,217 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:32:18,226 | INFO | src.api.routes.predict | Received single URL prediction request: https://paypaI.com-login-example.org
+2026-03-16 21:32:18,226 | INFO | src.api.services.prediction_service | Extracting features for URL: https://paypaI.com-login-example.org
+2026-03-16 21:32:18,227 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:32:18,616 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:32:18,625 | INFO | src.api.routes.predict | Received single URL prediction request: https://paypaI.com-login-example.org
+2026-03-16 21:32:18,625 | INFO | src.api.services.prediction_service | Extracting features for URL: https://paypaI.com-login-example.org
+2026-03-16 21:32:18,626 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:32:18,796 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:32:18,800 | INFO | src.api.routes.predict | Received single URL prediction request: https://paypaI.com-login-example.org
+2026-03-16 21:32:18,800 | INFO | src.api.services.prediction_service | Extracting features for URL: https://paypaI.com-login-example.org
+2026-03-16 21:32:18,801 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:32:19,297 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:32:19,305 | INFO | src.api.routes.predict | Received single URL prediction request: https://paypaI.com-login-example.org
+2026-03-16 21:32:19,305 | INFO | src.api.services.prediction_service | Extracting features for URL: https://paypaI.com-login-example.org
+2026-03-16 21:32:19,306 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:32:19,479 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:32:19,483 | INFO | src.api.routes.predict | Received single URL prediction request: https://paypaI.com-login-example.org
+2026-03-16 21:32:19,483 | INFO | src.api.services.prediction_service | Extracting features for URL: https://paypaI.com-login-example.org
+2026-03-16 21:32:19,483 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:32:19,628 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:32:19,631 | INFO | src.api.routes.predict | Received single URL prediction request: https://paypaI.com-login-example.org
+2026-03-16 21:32:19,632 | INFO | src.api.services.prediction_service | Extracting features for URL: https://paypaI.com-login-example.org
+2026-03-16 21:32:19,632 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:32:19,795 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:32:19,798 | INFO | src.api.routes.predict | Received single URL prediction request: https://paypaI.com-login-example.org
+2026-03-16 21:32:19,798 | INFO | src.api.services.prediction_service | Extracting features for URL: https://paypaI.com-login-example.org
+2026-03-16 21:32:19,798 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:32:28,389 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:32:39,305 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:32:39,316 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:32:39,324 | INFO | src.api.routes.predict | Received single URL prediction request: https://www.google.com
+2026-03-16 21:32:39,325 | INFO | src.api.services.prediction_service | Extracting features for URL: https://www.google.com
+2026-03-16 21:32:39,325 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:33:08,895 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:33:08,896 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:33:08,951 | INFO | src.api.routes.predict | Received single URL prediction request: https://paypaI.com-login-example.org
+2026-03-16 21:33:08,951 | INFO | src.api.services.prediction_service | Extracting features for URL: https://paypaI.com-login-example.org
+2026-03-16 21:33:08,952 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:33:26,970 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:33:26,986 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:33:26,991 | INFO | src.api.routes.predict | Received single URL prediction request: https://www.wikipedia.org
+2026-03-16 21:33:26,991 | INFO | src.api.services.prediction_service | Extracting features for URL: https://www.wikipedia.org
+2026-03-16 21:33:26,992 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:41:12,504 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
+2026-03-16 21:41:13,352 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
+2026-03-16 21:42:32,430 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:42:47,359 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:42:47,414 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:42:47,419 | INFO | src.api.routes.predict | Received single URL prediction request: https://www.wikipedia.org
+2026-03-16 21:42:47,419 | INFO | src.api.services.prediction_service | Extracting features for URL: https://www.wikipedia.org
+2026-03-16 21:42:47,420 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:43:01,330 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:43:01,351 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:43:01,357 | INFO | src.api.routes.predict | Received single URL prediction request: https://github.com
+2026-03-16 21:43:01,357 | INFO | src.api.services.prediction_service | Extracting features for URL: https://github.com
+2026-03-16 21:43:01,357 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:43:02,758 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:43:02,768 | INFO | src.api.routes.predict | Received single URL prediction request: https://github.com
+2026-03-16 21:43:02,768 | INFO | src.api.services.prediction_service | Extracting features for URL: https://github.com
+2026-03-16 21:43:02,770 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:43:03,474 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:43:03,481 | INFO | src.api.routes.predict | Received single URL prediction request: https://github.com
+2026-03-16 21:43:03,481 | INFO | src.api.services.prediction_service | Extracting features for URL: https://github.com
+2026-03-16 21:43:03,482 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:43:03,692 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:43:03,698 | INFO | src.api.routes.predict | Received single URL prediction request: https://github.com
+2026-03-16 21:43:03,698 | INFO | src.api.services.prediction_service | Extracting features for URL: https://github.com
+2026-03-16 21:43:03,699 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:43:03,823 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:43:03,826 | INFO | src.api.routes.predict | Received single URL prediction request: https://github.com
+2026-03-16 21:43:03,826 | INFO | src.api.services.prediction_service | Extracting features for URL: https://github.com
+2026-03-16 21:43:03,827 | INFO | src.api.services.prediction_service | Preprocessing data for prediction...
+2026-03-16 21:45:31,859 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:45:51,101 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:45:51,110 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:45:51,119 | INFO | src.api.routes.predict | Received single URL prediction request: https://www.python.org
+2026-03-16 21:45:51,120 | INFO | src.api.services.prediction_service | Extracting features for URL: https://www.python.org
+2026-03-16 21:45:51,121 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
+2026-03-16 21:45:51,526 | INFO | src.api.services.prediction_service | Predicting using model pipeline...
+2026-03-16 21:46:49,141 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:46:49,228 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:46:49,233 | INFO | src.api.routes.predict | Received single URL prediction request: https://bit.ly/3Example
+2026-03-16 21:46:49,233 | INFO | src.api.services.prediction_service | Extracting features for URL: https://bit.ly/3Example
+2026-03-16 21:46:49,234 | INFO | src.api.services.prediction_service | Predicting using model pipeline...
+2026-03-16 21:47:04,680 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:47:04,689 | INFO | __main__ | Streamlit app starting
+2026-03-16 21:47:04,698 | INFO | src.api.routes.predict | Received single URL prediction request: https://paypaI.com-login-example.org
+2026-03-16 21:47:04,699 | INFO | src.api.services.prediction_service | Extracting features for URL: https://paypaI.com-login-example.org
+2026-03-16 21:47:04,699 | INFO | src.api.services.prediction_service | Predicting using model pipeline...

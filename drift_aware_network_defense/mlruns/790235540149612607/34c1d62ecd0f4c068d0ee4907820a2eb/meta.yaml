@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/saurabh/Documents/Projects_ML/Intrusion_detection/drift_aware_network_defense/mlruns/790235540149612607/34c1d62ecd0f4c068d0ee4907820a2eb/artifacts
+end_time: 1773677259130
+entry_point_name: ''
+experiment_id: '790235540149612607'
+lifecycle_stage: active
+run_id: 34c1d62ecd0f4c068d0ee4907820a2eb
+run_name: unleashed-stoat-970
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773677259115
+status: 4
+tags: []
+user_id: saurabh

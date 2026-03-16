@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/saurabh/Documents/Projects_ML/Intrusion_detection/drift_aware_network_defense/mlruns/790235540149612607/eac51b960d9d4c3ba59edd37a7038b24/artifacts
+end_time: 1773675555485
+entry_point_name: ''
+experiment_id: '790235540149612607'
+lifecycle_stage: active
+run_id: eac51b960d9d4c3ba59edd37a7038b24
+run_name: valuable-mare-178
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773675553920
+status: 3
+tags: []
+user_id: saurabh
