@@ -1,0 +1,24 @@
+2026-03-17 01:32:20,886 | INFO | __main__ | Streamlit app starting
+2026-03-17 01:32:20,887 | INFO | __main__ | Backend not detected. Starting FastAPI server...
+2026-03-17 01:32:23,902 | INFO | __main__ | Backend started successfully.
+2026-03-17 01:32:38,405 | INFO | __main__ | Streamlit app starting
+2026-03-17 01:32:38,408 | INFO | __main__ | Streamlit app starting
+2026-03-17 01:32:38,445 | INFO | src.api.routes.predict | Received single URL prediction request: https://github.com.login-verification-example.net
+2026-03-17 01:32:38,446 | INFO | src.api.services.prediction_service | Extracting features for URL: https://github.com.login-verification-example.net
+2026-03-17 01:32:38,446 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
+2026-03-17 01:32:38,927 | INFO | src.api.services.prediction_service | Predicting using model pipeline...
+2026-03-17 01:37:00,780 | INFO | __main__ | Streamlit app starting
+2026-03-17 01:37:00,781 | INFO | __main__ | Backend not detected. Starting FastAPI server...
+2026-03-17 01:37:02,802 | INFO | __main__ | Backend started successfully.
+2026-03-17 01:37:22,332 | INFO | __main__ | Streamlit app starting
+2026-03-17 01:37:22,335 | INFO | __main__ | Streamlit app starting
+2026-03-17 01:40:36,605 | INFO | __main__ | Streamlit app starting
+2026-03-17 01:40:36,606 | INFO | __main__ | Backend not detected. Starting FastAPI server...
+2026-03-17 01:40:38,627 | INFO | __main__ | Backend started successfully.
+2026-03-17 01:40:54,197 | INFO | __main__ | Streamlit app starting
+2026-03-17 01:40:54,201 | INFO | __main__ | Streamlit app starting
+2026-03-17 01:48:14,054 | INFO | __main__ | Backend not detected. Starting FastAPI server...
+2026-03-17 01:48:16,070 | INFO | __main__ | Backend started successfully.
+2026-03-17 01:48:16,071 | INFO | __main__ | Streamlit app starting
+2026-03-17 01:48:30,628 | INFO | __main__ | Streamlit app starting
+2026-03-17 01:48:30,681 | INFO | __main__ | Streamlit app starting

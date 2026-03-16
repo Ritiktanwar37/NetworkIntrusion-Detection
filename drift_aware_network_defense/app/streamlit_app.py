@@ -2,6 +2,8 @@ import streamlit as st
 import pandas as pd
 import requests
 import sys
+import subprocess
+import time
 import os
 from pathlib import Path
 
@@ -9,16 +11,17 @@ from pathlib import Path
 root_path = Path(__file__).resolve().parents[1]
 sys.path.append(str(root_path))
 
-import subprocess
-import time
+# Import custom logger and exception
 from src.core.logger import get_logger
 from src.core.exceptions import BaseAppException
 
 logger = get_logger(__name__)
 
+# ---------------- BACKEND AUTO START (Robust Implementation) ---------------- #
+
 def is_backend_running(url="http://127.0.0.1:8000/health"):
     try:
-        response = requests.get(url, timeout=1)
+        response = requests.get(url, timeout=2)
         return response.status_code == 200
     except requests.exceptions.RequestException:
         return False
@@ -26,31 +29,38 @@ def is_backend_running(url="http://127.0.0.1:8000/health"):
 def start_backend():
     if not is_backend_running():
         logger.info("Backend not detected. Starting FastAPI server...")
-        # Use absolute path to python and main.py
+        
         api_main = root_path / "src" / "api" / "main.py"
         python_exe = sys.executable
         
-        # Start backend as a background process
-        process = subprocess.Popen(
-            [python_exe, str(api_main)],
-            stdout=subprocess.PIPE,
-            stderr=subprocess.PIPE,
-            cwd=str(root_path.parent)
-        )
-        # Give it a few seconds to warm up
-        time.sleep(3)
-        if is_backend_running():
-            logger.info("Backend started successfully.")
-            return True
-        else:
-            logger.error("Failed to start backend automatically.")
+        try:
+            # Start backend as a background process
+            subprocess.Popen(
+                [python_exe, str(api_main)],
+                cwd=str(root_path)
+            )
+            
+            # Smart wait until backend becomes ready
+            for i in range(10):
+                if is_backend_running():
+                    logger.info("Backend started successfully.")
+                    return True
+                time.sleep(1)
+            
+            logger.error("Backend failed to start after 10 seconds.")
+            return False
+        except Exception as e:
+            logger.error(f"Error launching backend: {e}")
             return False
     return True
 
+# Initialize backend on startup
+start_backend()
+
+# ---------------- STREAMLIT UI ---------------- #
+
 try:
     logger.info("Streamlit app starting")
-    # Try to ensure backend is running
-    backend_status = start_backend()
     st.set_page_config(page_title="Network Security Analysis", page_icon="🛡️", layout="wide")
 
     # Premium CSS injection
