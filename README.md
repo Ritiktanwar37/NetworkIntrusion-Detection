@@ -31,12 +31,19 @@ The system features a dual-interface architecture:
 ## 🖼️ Dashboard Preview
 
 <p align="center">
-  <img src="assets/dashboard_malicious.png" alt="Malicious URL Detection" width="48%">
-  <img src="assets/dashboard_safe.png" alt="Safe URL Detection" width="48%">
+  <img src="assets/dashboard_malicious.png" alt="Malicious URL Detection" width="90%">
+</p>
+<p align="center">
+  <em><strong>Figure 1:</strong> Detection of a malicious phishing URL with high AI confidence.</em>
 </p>
 
+<br>
+
 <p align="center">
-  <em>Live demonstration of the "Phishing Network Sentinel" dashboard detecting malicious vs. legitimate URLs.</em>
+  <img src="assets/dashboard_safe.png" alt="Safe URL Detection" width="90%">
+</p>
+<p align="center">
+  <em><strong>Figure 2:</strong> Identification of a legitimate, safe URL.</em>
 </p>
 
 ---
