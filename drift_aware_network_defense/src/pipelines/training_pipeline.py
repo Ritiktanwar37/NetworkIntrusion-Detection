@@ -50,6 +50,12 @@ class TrainingPipeline:
 
             # 7️⃣ Promote to Staging
             self.registry.transition_model_stage(version, stage="Staging")
+            
+            # 8️⃣ Export for Production (Render fix)
+            from pathlib import Path
+            root_path = Path(__file__).resolve().parents[2]
+            production_model_path = root_path / "models" / "latest_model"
+            self.tracker.save_model(model_pipeline, str(production_model_path))
 
             logger.info("Training pipeline completed successfully.")
 

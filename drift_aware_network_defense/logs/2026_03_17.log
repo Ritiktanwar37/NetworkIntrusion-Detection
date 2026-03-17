@@ -118,3 +118,38 @@ weighted avg       0.97      0.97      0.97      2211
 2026-03-17 11:39:50,355 | INFO | src.api.services.prediction_service | Extracting features for URL: https://github.com.login-verification-example.net
 2026-03-17 11:39:50,357 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
 2026-03-17 11:39:50,753 | INFO | src.api.services.prediction_service | Predicting using model pipeline...
+2026-03-17 11:58:33,845 | INFO | src.data.ingestion | Initializing MongoDB connection (with CSV fallback)...
+2026-03-17 11:58:35,862 | WARNING | src.data.ingestion | Failed to connect to MongoDB: localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 2.0s, Topology Description: <TopologyDescription id: 69b8f4913845e1dfffd021b7, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>. Falling back to local CSV.
+2026-03-17 11:58:35,883 | INFO | src.pipelines.training_pipeline | Starting training pipeline...
+2026-03-17 11:58:35,883 | INFO | src.data.ingestion | Fetching data from local CSV: /Users/saurabh/Documents/Projects_ML/Intrusion_detection/drift_aware_network_defense/src/data/phisingData.csv
+2026-03-17 11:58:35,907 | INFO | src.data.ingestion | Fetched 11055 records from CSV.
+2026-03-17 11:58:35,907 | INFO | src.data.validation | Starting schema validation...
+2026-03-17 11:58:35,908 | INFO | src.data.validation | Schema validation passed successfully.
+2026-03-17 11:58:35,910 | INFO | src.models.trainer | Splitting dataset into train and test sets...
+2026-03-17 11:58:35,916 | INFO | src.models.tuner | Starting hyperparameter tuning...
+2026-03-17 11:58:37,884 | INFO | src.models.tuner | Best parameters found: {'subsample': 0.8, 'n_estimators': 200, 'max_depth': 6, 'learning_rate': 0.1}
+2026-03-17 11:58:37,884 | INFO | src.models.trainer | Creating and training best model within a Pipeline...
+2026-03-17 11:58:38,137 | INFO | src.models.trainer | Evaluating pipeline model...
+2026-03-17 11:58:38,140 | INFO | src.models.trainer | Accuracy: 0.9751243781094527
+2026-03-17 11:58:38,140 | INFO | src.models.trainer | F1 Score: 0.9778493757551349
+2026-03-17 11:58:38,140 | INFO | src.models.trainer | Classification Report:
+2026-03-17 11:58:38,142 | INFO | src.models.trainer | 
+              precision    recall  f1-score   support
+
+           0       0.98      0.96      0.97       980
+           1       0.97      0.99      0.98      1231
+
+    accuracy                           0.98      2211
+   macro avg       0.98      0.97      0.97      2211
+weighted avg       0.98      0.98      0.98      2211
+
+2026-03-17 11:58:39,736 | INFO | src.mlflow_utils.registry | Registering model in MLflow registry...
+2026-03-17 11:58:39,757 | INFO | src.mlflow_utils.registry | Transitioning model version 4 to Staging
+2026-03-17 11:58:40,937 | INFO | src.mlflow_utils.tracker | Model saved locally to /Users/saurabh/Documents/Projects_ML/Intrusion_detection/drift_aware_network_defense/models/latest_model
+2026-03-17 11:58:40,937 | INFO | src.pipelines.training_pipeline | Training pipeline completed successfully.
+2026-03-17 11:58:50,888 | INFO | src.api.services.model_loader | Loading exported production model from /Users/saurabh/Documents/Projects_ML/Intrusion_detection/drift_aware_network_defense/models/latest_model
+2026-03-17 11:58:51,424 | INFO | src.api.services.model_loader | Loading exported production model from /Users/saurabh/Documents/Projects_ML/Intrusion_detection/drift_aware_network_defense/models/latest_model
+2026-03-17 12:01:03,052 | INFO | src.api.routes.predict | Received single URL prediction request: https://github.com.login-verification-example.net
+2026-03-17 12:01:03,053 | INFO | src.api.services.prediction_service | Extracting features for URL: https://github.com.login-verification-example.net
+2026-03-17 12:01:03,054 | INFO | src.api.services.model_loader | Loading exported production model from /Users/saurabh/Documents/Projects_ML/Intrusion_detection/drift_aware_network_defense/models/latest_model
+2026-03-17 12:01:03,436 | INFO | src.api.services.prediction_service | Predicting using model pipeline...

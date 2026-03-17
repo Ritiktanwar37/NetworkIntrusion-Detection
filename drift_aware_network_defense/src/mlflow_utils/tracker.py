@@ -27,5 +27,14 @@ class MLflowTracker:
         import mlflow.sklearn
         mlflow.sklearn.log_model(model, artifact_path)
 
+    def save_model(self, model, path):
+        import mlflow.sklearn
+        import shutil
+        import os
+        if os.path.exists(path):
+            shutil.rmtree(path)
+        mlflow.sklearn.save_model(model, path)
+        logger.info(f"Model saved locally to {path}")
+
     def end_run(self):
         mlflow.end_run()

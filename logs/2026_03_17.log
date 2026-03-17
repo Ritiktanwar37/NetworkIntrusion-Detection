@@ -46,3 +46,8 @@
 2026-03-17 11:39:41,137 | INFO | __main__ | Streamlit app starting
 2026-03-17 11:39:50,318 | INFO | __main__ | Streamlit app starting
 2026-03-17 11:39:50,319 | INFO | __main__ | Streamlit app starting
+2026-03-17 12:00:52,354 | INFO | __main__ | Backend not detected. Starting FastAPI server...
+2026-03-17 12:00:54,376 | INFO | __main__ | Backend started successfully.
+2026-03-17 12:00:54,376 | INFO | __main__ | Streamlit app starting
+2026-03-17 12:01:02,995 | INFO | __main__ | Streamlit app starting
+2026-03-17 12:01:03,049 | INFO | __main__ | Streamlit app starting

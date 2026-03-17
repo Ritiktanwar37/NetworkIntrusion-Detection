@@ -8,3 +8,9 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Logs and Local Data
+logs/
+drift_aware_network_defense/logs/
+drift_aware_network_defense/mlruns/
+.DS_Store
