@@ -15,7 +15,19 @@ class Settings:
         if not self.config_path.exists():
             return {}
         with open(self.config_path, "r") as f:
-            return yaml.safe_load(f)
+            config = yaml.safe_load(f)
+            
+        # Dynamically fix tracking_uri to be absolute based on base_path if it's relative
+        if "mlflow" in config and "tracking_uri" in config["mlflow"]:
+            uri = config["mlflow"]["tracking_uri"]
+            if not uri.startswith("http") and not uri.startswith("file://") and not uri.startswith("sqlite"):
+                # If it's a simple path, make it relative to the drift_aware_network_defense directory
+                # base_path points to Intrusion_detection, drift_aware is parents[2]
+                # Wait, base_path = Path(__file__).resolve().parents[2] 
+                # src/core/config.py -> parents[1] is src/core, parents[2] is drift_aware_network_defense
+                config["mlflow"]["tracking_uri"] = f"file://{str(self.base_path / uri)}"
+                
+        return config
 
     def get(self, key: str, default=None):
         keys = key.split(".")

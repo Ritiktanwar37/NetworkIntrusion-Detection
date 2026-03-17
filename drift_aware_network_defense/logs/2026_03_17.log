@@ -13,3 +13,108 @@
 2026-03-17 01:48:30,685 | INFO | src.api.services.prediction_service | Extracting features for URL: https://google.secure-login-example.com
 2026-03-17 01:48:30,686 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
 2026-03-17 01:48:31,088 | INFO | src.api.services.prediction_service | Predicting using model pipeline...
+2026-03-17 11:30:38,226 | INFO | src.api.routes.predict | Received single URL prediction request: https://google.secure-login-example.com
+2026-03-17 11:30:38,227 | INFO | src.api.services.prediction_service | Extracting features for URL: https://google.secure-login-example.com
+2026-03-17 11:30:38,228 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
+2026-03-17 11:30:38,354 | ERROR | src.api.services.model_loader | Failed to load model from MLflow: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:38,354 | ERROR | src.api.services.prediction_service | Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:38,354 | ERROR | src.api.services.prediction_service | URL feature extraction failed: Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:38,354 | ERROR | src.api.routes.predict | URL prediction error: URL scan failed: Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:45,533 | INFO | src.api.routes.predict | Received single URL prediction request: https://google.secure-login-example.com
+2026-03-17 11:30:45,533 | INFO | src.api.services.prediction_service | Extracting features for URL: https://google.secure-login-example.com
+2026-03-17 11:30:45,535 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
+2026-03-17 11:30:45,538 | ERROR | src.api.services.model_loader | Failed to load model from MLflow: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:45,538 | ERROR | src.api.services.prediction_service | Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:45,538 | ERROR | src.api.services.prediction_service | URL feature extraction failed: Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:45,538 | ERROR | src.api.routes.predict | URL prediction error: URL scan failed: Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:46,439 | INFO | src.api.routes.predict | Received single URL prediction request: https://google.secure-login-example.com
+2026-03-17 11:30:46,439 | INFO | src.api.services.prediction_service | Extracting features for URL: https://google.secure-login-example.com
+2026-03-17 11:30:46,440 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
+2026-03-17 11:30:46,442 | ERROR | src.api.services.model_loader | Failed to load model from MLflow: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:46,442 | ERROR | src.api.services.prediction_service | Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:46,442 | ERROR | src.api.services.prediction_service | URL feature extraction failed: Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:46,442 | ERROR | src.api.routes.predict | URL prediction error: URL scan failed: Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:46,799 | INFO | src.api.routes.predict | Received single URL prediction request: https://google.secure-login-example.com
+2026-03-17 11:30:46,799 | INFO | src.api.services.prediction_service | Extracting features for URL: https://google.secure-login-example.com
+2026-03-17 11:30:46,800 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
+2026-03-17 11:30:46,802 | ERROR | src.api.services.model_loader | Failed to load model from MLflow: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:46,802 | ERROR | src.api.services.prediction_service | Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:46,802 | ERROR | src.api.services.prediction_service | URL feature extraction failed: Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:46,803 | ERROR | src.api.routes.predict | URL prediction error: URL scan failed: Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:46,961 | INFO | src.api.routes.predict | Received single URL prediction request: https://google.secure-login-example.com
+2026-03-17 11:30:46,961 | INFO | src.api.services.prediction_service | Extracting features for URL: https://google.secure-login-example.com
+2026-03-17 11:30:46,962 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
+2026-03-17 11:30:46,963 | ERROR | src.api.services.model_loader | Failed to load model from MLflow: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:46,963 | ERROR | src.api.services.prediction_service | Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:46,963 | ERROR | src.api.services.prediction_service | URL feature extraction failed: Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:46,963 | ERROR | src.api.routes.predict | URL prediction error: URL scan failed: Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:47,127 | INFO | src.api.routes.predict | Received single URL prediction request: https://google.secure-login-example.com
+2026-03-17 11:30:47,127 | INFO | src.api.services.prediction_service | Extracting features for URL: https://google.secure-login-example.com
+2026-03-17 11:30:47,128 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
+2026-03-17 11:30:47,129 | ERROR | src.api.services.model_loader | Failed to load model from MLflow: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:47,129 | ERROR | src.api.services.prediction_service | Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:47,129 | ERROR | src.api.services.prediction_service | URL feature extraction failed: Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:47,129 | ERROR | src.api.routes.predict | URL prediction error: URL scan failed: Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:47,293 | INFO | src.api.routes.predict | Received single URL prediction request: https://google.secure-login-example.com
+2026-03-17 11:30:47,294 | INFO | src.api.services.prediction_service | Extracting features for URL: https://google.secure-login-example.com
+2026-03-17 11:30:47,294 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
+2026-03-17 11:30:47,295 | ERROR | src.api.services.model_loader | Failed to load model from MLflow: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:47,295 | ERROR | src.api.services.prediction_service | Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:47,295 | ERROR | src.api.services.prediction_service | URL feature extraction failed: Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:47,295 | ERROR | src.api.routes.predict | URL prediction error: URL scan failed: Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:47,458 | INFO | src.api.routes.predict | Received single URL prediction request: https://google.secure-login-example.com
+2026-03-17 11:30:47,458 | INFO | src.api.services.prediction_service | Extracting features for URL: https://google.secure-login-example.com
+2026-03-17 11:30:47,458 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
+2026-03-17 11:30:47,459 | ERROR | src.api.services.model_loader | Failed to load model from MLflow: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:47,459 | ERROR | src.api.services.prediction_service | Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:47,459 | ERROR | src.api.services.prediction_service | URL feature extraction failed: Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:47,459 | ERROR | src.api.routes.predict | URL prediction error: URL scan failed: Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:52,817 | INFO | src.api.routes.predict | Received single URL prediction request: https://google.secure-login-example.com
+2026-03-17 11:30:52,817 | INFO | src.api.services.prediction_service | Extracting features for URL: https://google.secure-login-example.com
+2026-03-17 11:30:52,818 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
+2026-03-17 11:30:52,820 | ERROR | src.api.services.model_loader | Failed to load model from MLflow: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:52,820 | ERROR | src.api.services.prediction_service | Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:52,820 | ERROR | src.api.services.prediction_service | URL feature extraction failed: Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:30:52,820 | ERROR | src.api.routes.predict | URL prediction error: URL scan failed: Prediction failed: Model loading failed: Registered Model with name=network_defense_model not found
+2026-03-17 11:33:32,548 | INFO | src.api.routes.predict | Received single URL prediction request: https://account-security-update.verify-login-service-example.co
+2026-03-17 11:33:32,548 | INFO | src.api.services.prediction_service | Extracting features for URL: https://account-security-update.verify-login-service-example.co
+2026-03-17 11:33:32,550 | ERROR | src.api.services.prediction_service | Prediction failed: ModelLoader.load_latest_model() got an unexpected keyword argument 'stage'
+2026-03-17 11:33:32,550 | ERROR | src.api.services.prediction_service | URL feature extraction failed: Prediction failed: ModelLoader.load_latest_model() got an unexpected keyword argument 'stage'
+2026-03-17 11:33:32,550 | ERROR | src.api.routes.predict | URL prediction error: URL scan failed: Prediction failed: ModelLoader.load_latest_model() got an unexpected keyword argument 'stage'
+2026-03-17 11:33:36,414 | INFO | src.api.routes.predict | Received single URL prediction request: https://account-security-update.verify-login-service-example.co
+2026-03-17 11:33:36,414 | INFO | src.api.services.prediction_service | Extracting features for URL: https://account-security-update.verify-login-service-example.co
+2026-03-17 11:33:36,415 | ERROR | src.api.services.prediction_service | Prediction failed: ModelLoader.load_latest_model() got an unexpected keyword argument 'stage'
+2026-03-17 11:33:36,415 | ERROR | src.api.services.prediction_service | URL feature extraction failed: Prediction failed: ModelLoader.load_latest_model() got an unexpected keyword argument 'stage'
+2026-03-17 11:33:36,415 | ERROR | src.api.routes.predict | URL prediction error: URL scan failed: Prediction failed: ModelLoader.load_latest_model() got an unexpected keyword argument 'stage'
+2026-03-17 11:37:24,031 | INFO | src.data.ingestion | Initializing MongoDB connection (with CSV fallback)...
+2026-03-17 11:37:26,051 | WARNING | src.data.ingestion | Failed to connect to MongoDB: localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 2.0s, Topology Description: <TopologyDescription id: 69b8ef9c2ce9eec03b23c297, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>. Falling back to local CSV.
+2026-03-17 11:37:26,074 | INFO | src.pipelines.training_pipeline | Starting training pipeline...
+2026-03-17 11:37:26,074 | INFO | src.data.ingestion | Fetching data from local CSV: /Users/saurabh/Documents/Projects_ML/Intrusion_detection/drift_aware_network_defense/src/data/phisingData.csv
+2026-03-17 11:37:26,093 | INFO | src.data.ingestion | Fetched 11055 records from CSV.
+2026-03-17 11:37:26,093 | INFO | src.data.validation | Starting schema validation...
+2026-03-17 11:37:26,093 | INFO | src.data.validation | Schema validation passed successfully.
+2026-03-17 11:37:26,096 | INFO | src.models.trainer | Splitting dataset into train and test sets...
+2026-03-17 11:37:26,100 | INFO | src.models.tuner | Starting hyperparameter tuning...
+2026-03-17 11:37:28,263 | INFO | src.models.tuner | Best parameters found: {'subsample': 1.0, 'n_estimators': 300, 'max_depth': 6, 'learning_rate': 0.1}
+2026-03-17 11:37:28,264 | INFO | src.models.trainer | Creating and training best model within a Pipeline...
+2026-03-17 11:37:28,627 | INFO | src.models.trainer | Evaluating pipeline model...
+2026-03-17 11:37:28,631 | INFO | src.models.trainer | Accuracy: 0.9728629579375848
+2026-03-17 11:37:28,631 | INFO | src.models.trainer | F1 Score: 0.975767366720517
+2026-03-17 11:37:28,631 | INFO | src.models.trainer | Classification Report:
+2026-03-17 11:37:28,633 | INFO | src.models.trainer | 
+              precision    recall  f1-score   support
+
+           0       0.98      0.96      0.97       980
+           1       0.97      0.98      0.98      1231
+
+    accuracy                           0.97      2211
+   macro avg       0.97      0.97      0.97      2211
+weighted avg       0.97      0.97      0.97      2211
+
+2026-03-17 11:37:30,314 | INFO | src.mlflow_utils.registry | Registering model in MLflow registry...
+2026-03-17 11:37:30,333 | INFO | src.mlflow_utils.registry | Transitioning model version 3 to Staging
+2026-03-17 11:37:30,338 | INFO | src.pipelines.training_pipeline | Training pipeline completed successfully.
+2026-03-17 11:39:50,354 | INFO | src.api.routes.predict | Received single URL prediction request: https://github.com.login-verification-example.net
+2026-03-17 11:39:50,355 | INFO | src.api.services.prediction_service | Extracting features for URL: https://github.com.login-verification-example.net
+2026-03-17 11:39:50,357 | INFO | src.api.services.model_loader | Loading latest model from stage: Staging
+2026-03-17 11:39:50,753 | INFO | src.api.services.prediction_service | Predicting using model pipeline...

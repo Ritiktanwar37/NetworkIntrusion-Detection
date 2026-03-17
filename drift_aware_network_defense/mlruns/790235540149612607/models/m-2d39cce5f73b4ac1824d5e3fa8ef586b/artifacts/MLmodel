@@ -1,0 +1,23 @@
+artifact_path: file:///Users/saurabh/Documents/Projects_ML/Intrusion_detection/drift_aware_network_defense/mlruns/790235540149612607/models/m-2d39cce5f73b4ac1824d5e3fa8ef586b/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.10.1
+model_id: m-2d39cce5f73b4ac1824d5e3fa8ef586b
+model_size_bytes: 744412
+model_uuid: m-2d39cce5f73b4ac1824d5e3fa8ef586b
+prompts: null
+run_id: cdb5a04c537a40b4a8bee77a872007c0
+utc_time_created: '2026-03-17 06:07:28.724441'

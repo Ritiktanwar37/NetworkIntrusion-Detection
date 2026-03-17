@@ -22,3 +22,27 @@
 2026-03-17 01:48:16,071 | INFO | __main__ | Streamlit app starting
 2026-03-17 01:48:30,628 | INFO | __main__ | Streamlit app starting
 2026-03-17 01:48:30,681 | INFO | __main__ | Streamlit app starting
+2026-03-17 11:30:21,769 | INFO | __main__ | Backend not detected. Starting FastAPI server...
+2026-03-17 11:30:23,788 | INFO | __main__ | Backend started successfully.
+2026-03-17 11:30:23,788 | INFO | __main__ | Streamlit app starting
+2026-03-17 11:30:38,188 | INFO | __main__ | Streamlit app starting
+2026-03-17 11:30:38,222 | INFO | __main__ | Streamlit app starting
+2026-03-17 11:30:45,526 | INFO | __main__ | Streamlit app starting
+2026-03-17 11:30:46,432 | INFO | __main__ | Streamlit app starting
+2026-03-17 11:30:46,793 | INFO | __main__ | Streamlit app starting
+2026-03-17 11:30:46,957 | INFO | __main__ | Streamlit app starting
+2026-03-17 11:30:47,124 | INFO | __main__ | Streamlit app starting
+2026-03-17 11:30:47,290 | INFO | __main__ | Streamlit app starting
+2026-03-17 11:30:47,454 | INFO | __main__ | Streamlit app starting
+2026-03-17 11:30:52,809 | INFO | __main__ | Streamlit app starting
+2026-03-17 11:33:14,551 | INFO | __main__ | Backend not detected. Starting FastAPI server...
+2026-03-17 11:33:16,572 | INFO | __main__ | Backend started successfully.
+2026-03-17 11:33:16,572 | INFO | __main__ | Streamlit app starting
+2026-03-17 11:33:32,503 | INFO | __main__ | Streamlit app starting
+2026-03-17 11:33:32,544 | INFO | __main__ | Streamlit app starting
+2026-03-17 11:33:36,407 | INFO | __main__ | Streamlit app starting
+2026-03-17 11:39:39,128 | INFO | __main__ | Backend not detected. Starting FastAPI server...
+2026-03-17 11:39:41,137 | INFO | __main__ | Backend started successfully.
+2026-03-17 11:39:41,137 | INFO | __main__ | Streamlit app starting
+2026-03-17 11:39:50,318 | INFO | __main__ | Streamlit app starting
+2026-03-17 11:39:50,319 | INFO | __main__ | Streamlit app starting

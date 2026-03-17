@@ -9,7 +9,7 @@ database:
   batch_size: 10000
 
 mlflow:
-  tracking_uri: file:///Users/saurabh/Documents/Projects_ML/Intrusion_detection/drift_aware_network_defense/mlruns
+  tracking_uri: "mlruns"
   experiment_name: network_defense_experiment
   registered_model_name: network_defense_model
 

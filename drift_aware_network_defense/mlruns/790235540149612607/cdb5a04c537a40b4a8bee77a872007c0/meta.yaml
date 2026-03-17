@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/saurabh/Documents/Projects_ML/Intrusion_detection/drift_aware_network_defense/mlruns/790235540149612607/cdb5a04c537a40b4a8bee77a872007c0/artifacts
+end_time: 1773727650314
+entry_point_name: ''
+experiment_id: '790235540149612607'
+lifecycle_stage: active
+run_id: cdb5a04c537a40b4a8bee77a872007c0
+run_name: brawny-hawk-650
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1773727648710
+status: 3
+tags: []
+user_id: saurabh
