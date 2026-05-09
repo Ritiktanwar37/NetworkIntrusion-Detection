@@ -138,3 +138,4 @@ The Web UI will be available at [http://localhost:8501](http://localhost:8501).
 <p align="center">
   Built with ❤️ for a Safer Web
 </p>
+Updated by Ritik Tanwar
